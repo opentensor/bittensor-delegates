@@ -460,5 +460,11 @@
           "url": "",
           "description": "Decentralization is a mindset - We support Bittensor with this power",
           "signature": "6a30e91de8ebd0cae6553634eb194fa172416efadf19ad3da810c841d8f41244eb136995d3f864bb635ee5f41c673d46d4c1a7373554419376a167c92f89dc8a"
+    },
+    "5GWXrHKHNixWPt8JbMWDoVxDVDZtZtaD1DVqtDGApMTRBaWY": {
+        "name": "taoLumberjack",
+        "url": "",
+        "description": "Average IT guy turned TAO Validator who wants to be outside chopping wood in a flannel.",
+        "signature": "8ec42c765cc6bec186c77a4bed38514b636df59a939dc7fd238fad9b0be7fc0f839c5e8f48f011b3f2144e9a7dddde668550cebaa5aa5206a7f5dbff9401ba8a"
     }
 }
