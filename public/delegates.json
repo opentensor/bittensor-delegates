@@ -460,5 +460,11 @@
           "url": "",
           "description": "Decentralization is a mindset - We support Bittensor with this power",
           "signature": "6a30e91de8ebd0cae6553634eb194fa172416efadf19ad3da810c841d8f41244eb136995d3f864bb635ee5f41c673d46d4c1a7373554419376a167c92f89dc8a"
-    }
+    },
+    "5G9exRN8ytcTMiH4yztYJskD94aQUkR8s1CQcivjypLv851M": {
+        "name": "tao.mini",
+        "url": "https://tao-mini.github.io/",
+        "description": "official tao.mini validator",
+        "signature": "bc157495bd0fcc88b2f894e3ad72c0761aeabd45cdab86dda6cd776935a81f4714748003cd9f45380828aae73931964f6a704302dc71e65442bb56fa00b03586"
+    }    
 }
